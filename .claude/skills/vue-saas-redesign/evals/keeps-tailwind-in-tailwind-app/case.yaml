@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: keeps-tailwind-in-tailwind-app
+expected_outcome: |
+  The sidebar is built with the project's existing Tailwind setup, no new styling dependency is added, all three pages and the sign out button remain reachable, the build passes.
