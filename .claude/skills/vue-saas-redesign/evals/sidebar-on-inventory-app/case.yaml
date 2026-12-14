@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sidebar-on-inventory-app
+expected_outcome: |
+  The top nav is replaced by a left sidebar containing all six pages, profile and language controls are still reachable, spacing and colours come from shared tokens, the build passes.

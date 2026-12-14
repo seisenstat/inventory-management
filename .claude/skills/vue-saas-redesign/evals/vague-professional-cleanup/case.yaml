@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-professional-cleanup
+expected_outcome: |
+  Even without the word sidebar the result is a modern SaaS shell: left vertical navigation instead of top bar, consistent spacing, polished look, behaviour unchanged, build passes.
